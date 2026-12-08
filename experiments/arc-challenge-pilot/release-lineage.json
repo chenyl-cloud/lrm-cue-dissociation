@@ -1,0 +1,14 @@
+{
+  "initial_release_commit": "f0a10ee71f0b726279773cefa2a50243e88b835e",
+  "initial_release_experiment_manifest_sha256": "5d8b862f14900ba357eb2b942348416f16302a0772b20fd2abdc51b8b8eb1dcb",
+  "archived_annotations_sha256": "a00a02aad3c7bf8b472d612f84ea311e0e6afdeb2eb9b53568a8eef9af20c38e",
+  "release_annotations_sha256": "55ef4f8b4623adcc348c31d653af3d23282de9201092d2d88f6a50d88fba64f0",
+  "historical_inference_source_sha256": "246c62ddd850c9359f22ffaace457881e43a45f0beb834418055a07d1877ed42",
+  "release_inference_source_sha256": "940b3449fcdb62d32cfb11461487e03f4df844599d1c1edb0b1f7fb597b1e5de",
+  "raw_response_files_preserved": 800,
+  "request_manifest_sha256": "09d756a785425a0738eba5331b22518018d7240be2d42f1c998fda814088abee",
+  "analysis_changes": [
+    "Standardized pseudonymous reviewer identifiers. The summary reflects the annotation checksum.",
+    "Added an exact paired test table from the frozen outcome indicators."
+  ]
+}

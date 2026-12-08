@@ -1,0 +1,28 @@
+{
+  "run_sha256": "b6177993f360a301b8253f67a4e4fe434927af0f536d4a360134349ebafc043b",
+  "layout": {
+    "regular": {
+      "n": 80,
+      "correct": 35,
+      "accuracy": 0.4375,
+      "statuses": {
+        "unparseable": 10,
+        "truncated": 18,
+        "ok": 52
+      }
+    },
+    "relabeled": {
+      "n": 80,
+      "correct": 36,
+      "accuracy": 0.45,
+      "statuses": {
+        "ok": 60,
+        "truncated": 15,
+        "unparseable": 5
+      }
+    }
+  },
+  "accuracy_loss_pp": -1.25,
+  "within_10pp": true,
+  "scope": "Development baseline only. Full paired behavior and review still required."
+}

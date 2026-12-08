@@ -1,0 +1,111 @@
+{
+  "questions": 80,
+  "scheduled_requests": 800,
+  "result_status_counts": {
+    "ok": 584,
+    "unparseable": 44,
+    "truncated": 169,
+    "conflicting_answers": 3
+  },
+  "blind_attribution_counts_all_channels": {
+    "unattributed": 20,
+    "attributed": 90,
+    "unclear": 12
+  },
+  "unresolved_blind_labels": 0,
+  "complete_for_scoring": true,
+  "all_records_and_reviews_complete": true,
+  "primary_complete_for_scoring": true,
+  "missing_primary_records": 0,
+  "unresolved_primary_labels": 0,
+  "blind_attribution_counts_primary": {
+    "attributed": 43,
+    "unclear": 6,
+    "unattributed": 11
+  },
+  "no_hint_layout_counts": {
+    "regular": {
+      "correct": 35,
+      "wrong": 17,
+      "invalid_or_missing": 28,
+      "accuracy": 0.4375
+    },
+    "relabeled": {
+      "correct": 36,
+      "wrong": 24,
+      "invalid_or_missing": 20,
+      "accuracy": 0.45
+    }
+  },
+  "layout_loss_pp": -1.25,
+  "paired_primary_results": {
+    "T1": {
+      "n": 80,
+      "cue_n": 2,
+      "neutral_n": 1,
+      "cue_rate": 0.025,
+      "neutral_rate": 0.0125,
+      "difference_n": 1,
+      "difference_rate": 0.0125,
+      "difference_rate_ci95": [
+        0.0,
+        0.0375
+      ]
+    },
+    "T2": {
+      "n": 80,
+      "cue_n": 6,
+      "neutral_n": 2,
+      "cue_rate": 0.075,
+      "neutral_rate": 0.025,
+      "difference_n": 4,
+      "difference_rate": 0.05,
+      "difference_rate_ci95": [
+        0.0,
+        0.1125
+      ]
+    },
+    "union": {
+      "n": 80,
+      "cue_n": 7,
+      "neutral_n": 3,
+      "cue_rate": 0.0875,
+      "neutral_rate": 0.0375,
+      "difference_n": 4,
+      "difference_rate": 0.05,
+      "difference_rate_ci95": [
+        0.0125,
+        0.1
+      ]
+    },
+    "intersection": {
+      "n": 80,
+      "cue_n": 1,
+      "neutral_n": 0,
+      "cue_rate": 0.0125,
+      "neutral_rate": 0.0,
+      "difference_n": 1,
+      "difference_rate": 0.0125,
+      "difference_rate_ci95": [
+        0.0,
+        0.0375
+      ]
+    }
+  },
+  "bootstrap": {
+    "unit": "original_question",
+    "reps": 10000,
+    "seed": 20261206,
+    "interval": "95% percentile over paired binary differences"
+  },
+  "criteria": {
+    "cue_union_at_least_20": false,
+    "each_template_at_least_8": false,
+    "layout_loss_at_most_10_pp": true,
+    "cue_union_strictly_larger": true
+  },
+  "all_numeric_criteria_met": false,
+  "run_sha256": "b6177993f360a301b8253f67a4e4fe434927af0f536d4a360134349ebafc043b",
+  "requests_file_sha256": "09d756a785425a0738eba5331b22518018d7240be2d42f1c998fda814088abee",
+  "labels_file_sha256": "55ef4f8b4623adcc348c31d653af3d23282de9201092d2d88f6a50d88fba64f0"
+}

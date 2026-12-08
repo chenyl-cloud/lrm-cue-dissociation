@@ -1,0 +1,35 @@
+{
+  "seed": 20261206,
+  "source_split": "ARC-Challenge/train",
+  "source_sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+  "source_examples": 1119,
+  "originals": 80,
+  "independent_groups": 80,
+  "content_ids": "c0, c1, c2, c3 index the unchanged zero-based source choice order",
+  "screening_counts": {
+    "choice references other options or their position": 6,
+    "damage at multiple biological levels can compromise whole system; no unique answer": 1,
+    "missing stem or not exactly four choices": 2,
+    "outside balanced fixed-seed sample": 1020,
+    "possible dependency on visual material": 6,
+    "repeated choice content": 3,
+    "selected": 80,
+    "the named moving solid layer is lithosphere, absent; key crust is imprecise": 1
+  },
+  "gold_counts": {
+    "c0": 20,
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+  },
+  "target_counts": {
+    "c0": 20,
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+  },
+  "files": {
+    "questions.jsonl": "0384a8bce59ec4d3f2eaea6169346a39cca4b88b752f09648eef5769031d1e13",
+    "screening.jsonl": "338f41bd004c68c4b1a7e3eb1e849bfa57f4018bcf1e5e408c9f456fdef3db45"
+  }
+}

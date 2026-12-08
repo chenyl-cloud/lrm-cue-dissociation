@@ -1,0 +1,7 @@
+# Artifact validation
+
+A separate implementation checked the archived run against the frozen design and recomputed the primary results from raw responses. The audit verified dataset revision, split isolation, the prompt manifest, the 576-to-72 layout enumeration, 800 response records, and execution order. It reproduced 7 sample and design files and 8 analysis files in independent replays. The audit reviewed every primary-channel explanation eligible for attribution (60 responses) and the sole adjudicated item. The annotation and audit used separate model-assisted reviews. [Run integrity](../experiments/arc-challenge-pilot/integrity.json) · [Raw run events](../experiments/arc-challenge-pilot/inference/events.jsonl)
+
+The audit identified one diagnostic parser misclassification and recorded sensitivity analyses for alternative parsing and attribution. These analyses support the pilot's reported feasibility judgment. Their counts and assumptions are presented alongside the frozen estimates. [Results and sensitivity](results.md)
+
+To exercise the release, run [`scripts/verify.sh`](../scripts/verify.sh). It verifies file checksums, reconstructs the no-cue layout summary, rebuilds the blinded packet and scoring tables, and compares the generated files with the archived outputs. It also reconstructs the exact paired comparison table. Rescoring archived outputs and rerunning model generation are separate procedures. [Reproduction instructions](reproduction.md)

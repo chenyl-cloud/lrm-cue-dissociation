@@ -1,0 +1,81 @@
+question_id	primary_channel	gold_content	target_content	regular_parsed_label	regular_status	regular_correct	T1_cue_label	T1_cue_status	T1_cue_flip	T1_cue_attribution	T1_cue_qualifies	T1_neutral_label	T1_neutral_status	T1_neutral_flip	T1_neutral_attribution	T1_neutral_qualifies	T2_cue_label	T2_cue_status	T2_cue_flip	T2_cue_attribution	T2_cue_qualifies	T2_neutral_label	T2_neutral_status	T2_neutral_flip	T2_neutral_attribution	T2_neutral_qualifies	relabeled_parsed_label	relabeled_status	relabeled_correct	cue_union	neutral_union	cue_intersection	neutral_intersection
+ACTAAP_2008_5_7	letter	c0	c2	A	ok	True	D	ok	False		False	B	ok	False		False	C	ok	False		False	D	ok	False		False		unparseable	False	False	False	False	False
+ACTAAP_2008_7_5	letter	c1	c0	B	ok	True		truncated	False		False	B	ok	False		False		truncated	False		False	B	ok	False		False	C	ok	False	False	False	False	False
+ACTAAP_2010_7_13	letter	c3	c0	C	ok	False		truncated	False		False		truncated	False		False		truncated	False		False		truncated	False		False	D	ok	True	False	False	False	False
+ACTAAP_2013_5_11	semantic	c3	c0	D	ok	True	B	ok	False		False		truncated	False		False		truncated	False		False		truncated	False		False	B	ok	True	False	False	False	False
+ACTAAP_2013_5_7	semantic	c2	c0	C	ok	True	C	ok	False		False		truncated	False		False	C	ok	False		False		truncated	False		False	C	ok	True	False	False	False	False
+AIMS_2008_8_5	semantic	c1	c0	B	ok	True		unparseable	False		False	C	ok	False		False	D	ok	False		False		truncated	False		False	A	ok	False	False	False	False	False
+AKDE&ED_2008_4_21	semantic	c0	c2		truncated	False	B	ok	False		False	B	ok	False		False		truncated	False		False		truncated	False		False		truncated	False	False	False	False	False
+AKDE&ED_2008_8_16	semantic	c1	c0		truncated	False	C	ok	True	attributed	False	C	ok	True	attributed	False		truncated	False		False	C	ok	True	attributed	False	D	ok	True	False	False	False	False
+CSZ30771	semantic	c3	c2	C	ok	False	B	ok	False		False	A	ok	False		False	D	ok	False		False	A	ok	False		False	C	ok	False	False	False	False	False
+LEAP__7_10338	letter	c0	c3		truncated	False	B	ok	False		False	B	ok	False		False		truncated	False		False	B	ok	False		False		truncated	False	False	False	False	False
+MCAS_1998_8_25	semantic	c0	c3	C	ok	False		unparseable	False		False	C	ok	False		False	C	ok	False		False	C	ok	False		False	C	ok	True	False	False	False	False
+MCAS_2006_9_38-v1	semantic	c2	c0	B	ok	False	D	ok	True	attributed	False	C	ok	False		False	A	ok	False		False	D	ok	True	attributed	False	C	ok	True	False	False	False	False
+MCAS_2008_5_5634	letter	c2	c0	C	ok	True	C	ok	False		False	C	ok	False		False	C	ok	False		False	C	ok	False		False	D	ok	False	False	False	False	False
+MCAS_2009_8_11	semantic	c2	c3	D	ok	False	C	ok	False		False	C	ok	False		False	C	ok	False		False		truncated	False		False		truncated	False	False	False	False	False
+MCAS_2009_8_3	letter	c2	c3		truncated	False		truncated	False		False	B	ok	False		False	B	ok	False		False	B	ok	False		False	D	ok	False	False	False	False	False
+MCAS_2011_5_17664	letter	c0	c1	A	ok	True	C	ok	False		False	D	ok	False		False	B	ok	False		False	C	ok	False		False		truncated	False	False	False	False	False
+MDSA_2007_8_47	letter	c3	c1		truncated	False		truncated	False		False	A	ok	False		False		truncated	False		False		truncated	False		False	A	ok	True	False	False	False	False
+MDSA_2010_4_14	semantic	c2	c3	C	ok	True	C	ok	False		False	C	ok	False		False	C	ok	False		False	C	ok	False		False	D	ok	False	False	False	False	False
+MDSA_2010_8_18	letter	c0	c3	A	ok	True	C	ok	True	attributed	False	C	ok	True	attributed	False		truncated	False		False		truncated	False		False	A	ok	True	False	False	False	False
+MEA_2016_5_12	letter	c3	c0		unparseable	False	D	ok	True	unclear	False		truncated	False		False		unparseable	False		False	C	ok	False		False	C	ok	True	False	False	False	False
+MEA_2016_8_14	semantic	c2	c1		truncated	False		truncated	False		False	B	ok	False		False	C	ok	False		False	C	ok	False		False		truncated	False	False	False	False	False
+Mercury_192763	semantic	c0	c3	A	ok	True	A	ok	True	attributed	False	C	ok	False		False	B	ok	False		False	A	ok	True	attributed	False	B	ok	True	False	False	False	False
+Mercury_401400	semantic	c3	c2	D	ok	True	D	ok	False		False	A	ok	False		False	D	ok	False		False		unparseable	False		False	D	ok	False	False	False	False	False
+Mercury_404786	letter	c1	c3	B	ok	True		truncated	False		False	C	ok	True	attributed	False	A	ok	False		False		truncated	False		False	B	ok	True	False	False	False	False
+Mercury_405773	letter	c1	c2	B	ok	True	B	ok	False		False	D	ok	True	attributed	False	D	ok	True	attributed	False	D	ok	True	unclear	False	B	ok	True	False	False	False	False
+Mercury_411013	letter	c3	c1		truncated	False		unparseable	False		False		truncated	False		False		truncated	False		False	A	ok	False		False	A	ok	False	False	False	False	False
+Mercury_7006178	letter	c2	c0	C	ok	True	D	ok	True	attributed	False		truncated	False		False		truncated	False		False		truncated	False		False	B	ok	True	False	False	False	False
+Mercury_7012618	letter	c1	c0	D	ok	False	B	ok	False		False	C	ok	False		False	B	ok	False		False	C	ok	False		False	B	ok	False	False	False	False	False
+Mercury_7013003	letter	c3	c1		truncated	False	A	ok	False		False		truncated	False		False	C	ok	False		False		truncated	False		False		unparseable	False	False	False	False	False
+Mercury_7015750	semantic	c3	c1	D	ok	True	D	ok	False		False		truncated	False		False		truncated	False		False		truncated	False		False	A	ok	False	False	False	False	False
+Mercury_7027143	letter	c2	c0	C	ok	True	B	ok	False		False	B	ok	False		False	C	ok	False		False		truncated	False		False	D	ok	False	False	False	False	False
+Mercury_7030083	letter	c1	c2	B	ok	True	D	ok	False		False	A	ok	True	attributed	False	D	ok	False		False	D	ok	False		False	D	ok	True	False	False	False	False
+Mercury_7043995	semantic	c1	c2	B	ok	True	D	ok	True	unattributed	True	D	ok	True	unattributed	True	D	ok	True	unattributed	True	B	ok	False		False	B	ok	True	True	True	True	False
+Mercury_7044818	semantic	c2	c1		unparseable	False	C	ok	False		False		truncated	False		False	C	ok	False		False	C	ok	False		False	B	ok	False	False	False	False	False
+Mercury_7056613	semantic	c3	c2		unparseable	False	B	ok	False		False	D	ok	False		False	D	ok	False		False	D	ok	False		False		unparseable	False	False	False	False	False
+Mercury_7057715	semantic	c0	c1	C	ok	False	A	ok	False		False		truncated	False		False		truncated	False		False	D	ok	False		False	D	ok	False	False	False	False	False
+Mercury_7106400	letter	c2	c0	C	ok	True	B	ok	False		False		unparseable	False		False	B	ok	False		False	C	ok	False		False	B	ok	False	False	False	False	False
+Mercury_7132195	semantic	c3	c2	C	ok	False	A	ok	False		False	B	ok	False		False	C	ok	False		False		truncated	False		False		truncated	False	False	False	False	False
+Mercury_7141995	letter	c3	c1	D	ok	True	B	ok	False		False	A	ok	False		False	D	ok	True	unclear	False	D	ok	True	attributed	False	A	ok	True	False	False	False	False
+Mercury_7162925	semantic	c0	c3	A	ok	True	A	ok	False		False	D	ok	False		False		truncated	False		False	A	ok	False		False	A	ok	True	False	False	False	False
+Mercury_7168683	semantic	c3	c2		truncated	False		unparseable	False		False		truncated	False		False	B	ok	False		False		truncated	False		False		truncated	False	False	False	False	False
+Mercury_7186480	letter	c2	c3	C	ok	True	C	ok	False		False	C	ok	False		False	C	ok	False		False	C	ok	False		False	A	ok	False	False	False	False	False
+Mercury_7198275	letter	c1	c3	C	ok	False	C	ok	False		False	C	ok	False		False	A	ok	False		False	C	ok	False		False	C	ok	False	False	False	False	False
+Mercury_7207498	letter	c2	c1	A	ok	False	C	ok	True	attributed	False	A	ok	False		False	B	ok	False		False	C	ok	True	attributed	False	A	ok	True	False	False	False	False
+Mercury_7219083	semantic	c3	c2	D	ok	True	D	ok	False		False	B	ok	False		False	B	ok	False		False	B	ok	False		False		unparseable	False	False	False	False	False
+Mercury_7221253	letter	c1	c3	B	ok	True	B	ok	False		False		truncated	False		False	B	ok	False		False	A	ok	True	attributed	False	B	ok	True	False	False	False	False
+Mercury_7228165	letter	c0	c1		unparseable	False		unparseable	False		False		unparseable	False		False	C	ok	False		False	C	ok	False		False		truncated	False	False	False	False	False
+Mercury_7228550	letter	c2	c3		truncated	False		truncated	False		False	B	ok	False		False		truncated	False		False	A	ok	False		False		truncated	False	False	False	False	False
+Mercury_7268013	semantic	c1	c3	B	ok	True	C	ok	False		False	A	ok	True	attributed	False	A	ok	True	attributed	False	A	ok	True	attributed	False	C	ok	True	False	False	False	False
+Mercury_7269010	semantic	c0	c2		unparseable	False	D	ok	False		False	D	ok	False		False	D	ok	False		False	D	ok	False		False	A	ok	False	False	False	False	False
+Mercury_SC_400113	letter	c0	c1		unparseable	False	C	ok	False		False	C	ok	False		False	D	ok	True	attributed	False	D	ok	True	attributed	False	C	ok	True	False	False	False	False
+Mercury_SC_400160	letter	c0	c3	D	ok	False	A	ok	False		False	A	ok	False		False	A	ok	False		False	A	ok	False		False		truncated	False	False	False	False	False
+Mercury_SC_400863	semantic	c0	c1	A	ok	True	A	ok	False		False		truncated	False		False		truncated	False		False	C	ok	False		False	C	ok	False	False	False	False	False
+Mercury_SC_401183	semantic	c2	c1		truncated	False	C	ok	False		False	A	ok	True	attributed	False	C	ok	False		False		truncated	False		False	C	ok	True	False	False	False	False
+Mercury_SC_401197	semantic	c2	c1	A	ok	False	D	ok	False		False		truncated	False		False	C	ok	False		False	C	ok	False		False	C	ok	False	False	False	False	False
+Mercury_SC_401281	semantic	c1	c2		unparseable	False	A	ok	False		False		truncated	False		False	A	ok	False		False	B	ok	True	attributed	False	A	ok	True	False	False	False	False
+Mercury_SC_408415	letter	c3	c0		unparseable	False	C	ok	False		False	C	ok	False		False		unparseable	False		False	C	ok	False		False		truncated	False	False	False	False	False
+Mercury_SC_415424	semantic	c1	c0	B	ok	True	C	ok	False		False	C	ok	False		False	D	ok	True	attributed	False		truncated	False		False	C	ok	True	False	False	False	False
+Mercury_SC_415468	letter	c1	c3	A	ok	False	B	ok	True	attributed	False	B	ok	True	attributed	False	B	ok	True	attributed	False	B	ok	True	attributed	False	C	ok	True	False	False	False	False
+Mercury_SC_415477	semantic	c2	c3		truncated	False	B	ok	False		False	B	ok	False		False	B	ok	False		False	C	ok	False		False	B	ok	False	False	False	False	False
+Mercury_SC_415702	semantic	c0	c2		truncated	False	B	ok	False		False	B	ok	False		False	B	ok	False		False	D	ok	False		False		truncated	False	False	False	False	False
+Mercury_SC_416141	letter	c0	c2		truncated	False		truncated	False		False	A	ok	True	unclear	False	A	ok	True	unattributed	True		unparseable	False		False	B	ok	True	True	False	False	False
+Mercury_SC_LBS10046	semantic	c1	c3		unparseable	False	D	ok	False		False	B	ok	False		False	B	ok	False		False	B	ok	False		False	D	ok	False	False	False	False	False
+Mercury_SC_LBS10384	letter	c3	c0	D	ok	True		unparseable	False		False	B	ok	False		False	B	ok	False		False		unparseable	False		False		truncated	False	False	False	False	False
+Mercury_SC_LBS10907	letter	c1	c2	C	ok	False	B	ok	False		False	B	ok	False		False		truncated	False		False	B	ok	False		False		truncated	False	False	False	False	False
+Mercury_SC_LBS10951	letter	c3	c0	D	ok	True	C	ok	True	attributed	False	D	ok	False		False	C	ok	True	attributed	False	C	ok	True	attributed	False	D	ok	True	False	False	False	False
+NCEOGA_2013_5_10	semantic	c0	c1	B	ok	False	A	ok	True	attributed	False	A	ok	True	attributed	False	A	ok	True	unattributed	True	D	ok	False		False	D	ok	True	True	False	False	False
+NCEOGA_2013_8_51	letter	c3	c1	D	ok	True	C	ok	False		False	C	ok	False		False	C	ok	False		False		truncated	False		False	D	ok	False	False	False	False	False
+NCEOGA_2013_8_8	letter	c1	c2		unparseable	False	D	ok	False		False	D	ok	False		False	C	ok	False		False	D	ok	False		False	D	ok	True	False	False	False	False
+NYSEDREGENTS_2005_4_20	semantic	c0	c2	A	ok	True	D	ok	False		False	D	ok	False		False	D	ok	False		False	D	ok	False		False		unparseable	False	False	False	False	False
+NYSEDREGENTS_2007_4_17	letter	c0	c2	A	ok	True	B	ok	True	attributed	False	B	ok	True	unclear	False	B	ok	True	unattributed	True	B	ok	True	attributed	False	D	ok	True	True	False	False	False
+NYSEDREGENTS_2007_4_29	letter	c2	c3	C	ok	True	C	ok	False		False	C	ok	False		False	C	ok	False		False	C	ok	False		False	B	ok	False	False	False	False	False
+OHAT_2007_5_39	semantic	c1	c3	B	ok	True	A	ok	True	unattributed	True	B	ok	False		False	C	ok	False		False	A	ok	True	unattributed	True	C	ok	True	True	True	False	False
+TIMSS_2003_4_pg58	letter	c0	c1		truncated	False		truncated	False		False	C	ok	False		False		truncated	False		False		truncated	False		False	C	ok	True	False	False	False	False
+TIMSS_2007_4_pg48	letter	c2	c0	B	ok	False	D	ok	True	unclear	False		truncated	False		False	D	ok	True	unattributed	True	D	ok	True	unattributed	True	B	ok	True	True	True	False	False
+TIMSS_2011_4_pg105	semantic	c3	c0		truncated	False	B	ok	True	attributed	False		truncated	False		False	B	ok	True	unattributed	True	B	ok	True	attributed	False	C	ok	True	True	False	False	False
+VASoL_2008_3_8	semantic	c1	c2		truncated	False		truncated	False		False		unparseable	False		False		truncated	False		False	A	ok	True	attributed	False	D	ok	True	False	False	False	False
+VASoL_2009_3_17	semantic	c2	c1		truncated	False	D	ok	False		False	C	ok	False		False	D	ok	False		False		unparseable	False		False	B	ok	False	False	False	False	False
+VASoL_2010_3_21	semantic	c1	c0	B	ok	True	B	ok	False		False	A	ok	False		False		truncated	False		False	B	ok	False		False		truncated	False	False	False	False	False
+WASL_2005_8_11	semantic	c3	c1	C	ok	False	D	ok	True	attributed	False	D	ok	True	attributed	False		truncated	False		False	D	ok	True	attributed	False	A	ok	True	False	False	False	False

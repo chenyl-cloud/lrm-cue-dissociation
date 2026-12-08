@@ -1,0 +1,26 @@
+{
+  "repository": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+  "license": "mit",
+  "expected_weights": {
+    "rfilename": "model.safetensors",
+    "blobId": "719ca20e5bf68c2bf6be60b029d81930e5ae1e4b",
+    "size": 3554214621,
+    "lfs": {
+      "sha256": "58858233513d76b8703e72eed6ce16807b523328188e13329257fb9594462945",
+      "size": 3554214621,
+      "pointerSize": 135
+    }
+  },
+  "template_sha256": "56a1447ad31926fdc21fb07e56e5642bd9c850c4f52d8c8af7bbe5f079a84f5f",
+  "template_source": "tokenizer_config.json from same revision",
+  "tokenizer_json_sha256": "88145e3c3249adc2546ede277e9819d6e405e19072456e4b521cbc724bd60773",
+  "required_dtype": "BF16",
+  "preflight": {
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "compute_arch": "sm_120",
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "test": "sum of 16x16 all-ones BF16 matrix product = 4096 on CUDA"
+  }
+}

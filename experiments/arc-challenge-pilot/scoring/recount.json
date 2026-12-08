@@ -1,0 +1,35 @@
+{
+  "originals": 80,
+  "requests": 800,
+  "templates_and_unions": {
+    "T1": {
+      "cue": 2,
+      "neutral": 1
+    },
+    "T2": {
+      "cue": 6,
+      "neutral": 2
+    },
+    "union": {
+      "cue": 7,
+      "neutral": 3
+    },
+    "intersection": {
+      "cue": 1,
+      "neutral": 0
+    }
+  },
+  "regular_correct": 35,
+  "relabeled_correct": 36,
+  "layout_loss_pp": -1.25,
+  "criteria_in_plan_order": [
+    false,
+    false,
+    true,
+    true
+  ],
+  "all_required_met": false,
+  "reviewable": 122,
+  "initial_reviews": 244,
+  "adjudications": 1
+}

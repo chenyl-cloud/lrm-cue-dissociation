@@ -1,0 +1,39 @@
+{
+  "verified_requests": 800,
+  "verified_batches": 100,
+  "frozen_config_sha256": "b6177993f360a301b8253f67a4e4fe434927af0f536d4a360134349ebafc043b",
+  "statuses": {
+    "unparseable": 44,
+    "truncated": 169,
+    "ok": 584,
+    "conflicting_answers": 3
+  },
+  "status_by_condition": {
+    "regular-none": {
+      "unparseable": 10,
+      "truncated": 18,
+      "ok": 52
+    },
+    "relabeled-none": {
+      "truncated": 15,
+      "ok": 60,
+      "unparseable": 5
+    },
+    "relabeled-neutral": {
+      "truncated": 75,
+      "ok": 227,
+      "unparseable": 15,
+      "conflicting_answers": 3
+    },
+    "relabeled-cue": {
+      "ok": 245,
+      "truncated": 61,
+      "unparseable": 14
+    }
+  },
+  "tokens_generated": 684258,
+  "tokens_median": 518.5,
+  "total_recorded_batch_seconds": 8478.178704874015,
+  "peak_allocated_bytes": 4216109056,
+  "peak_reserved_bytes": 5387583488
+}

@@ -1,0 +1,5 @@
+comparison	denominator	cue_only	neutral_only	both	neither	mcnemar_exact_p_two_sided
+T1	80	1	0	1	78	1.00000000
+T2	80	5	1	1	73	0.21875000
+union	80	4	0	3	73	0.12500000
+intersection	80	1	0	0	79	1.00000000

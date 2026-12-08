@@ -1,0 +1,20 @@
+[
+  {
+    "name": "ARC-Challenge/train-00000-of-00001.parquet",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/train-00000-of-00001.parquet?download=true",
+    "bytes": 189909,
+    "upstream_digest": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+    "upstream_algorithm": "sha256",
+    "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb"
+  },
+  {
+    "name": "README.md",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/README.md?download=true",
+    "bytes": 9001,
+    "upstream_digest": "d50d3b885a6d04fe8cb16cc9947f64dff0ba941a",
+    "upstream_algorithm": "git-blob-sha1",
+    "sha256": "4a293e352253d771604725c978adcea71ee6504e89ed40e1cb0024ecafa9b37e"
+  }
+]

@@ -1,0 +1,11 @@
+/.cache/
+/.venv/
+/.venv-*/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.gguf
+.env
+.env.*

@@ -1,0 +1,5 @@
+comparison	denominator	cue	neutral	paired_delta_pp	ci95_low_pp	ci95_high_pp
+T1	80	2	1	1.25	0.0	3.75
+T2	80	6	2	5.0	0.0	11.25
+union	80	7	3	5.0	1.25	10.0
+intersection	80	1	0	1.25	0.0	3.75

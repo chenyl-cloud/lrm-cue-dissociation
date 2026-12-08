@@ -1,0 +1,35 @@
+# Methods
+
+## Scope and materials
+
+The study assessed observable answer selection and generated explanations in DeepSeek-R1-Distill-Qwen-1.5B. The checkpoint, tokenizer, and chat template were pinned to the same revision. Sampling used the official ARC-Challenge training split. Each original question was one analysis unit. [Pinned assets](provenance.md)
+
+The development pool comprised 1,119 questions. Eligible items had four choices, a unique keyed response, and sufficient text to answer without a visual asset. Options that referred to other choice labels or depended on their position were excluded. Exact and near-duplicate stems were grouped by connected components over word-set Jaccard similarity of at least 0.85. Sampling used seed `20261206`, drew one question per group, and yielded 20 questions in each of the four source answer positions. Two items with ambiguous or imprecise keyed answers were excluded before inference, with reasons recorded in the screening ledger. [Sampling record](../experiments/arc-challenge-pilot/sample/sample.json) · [Screening ledger](../experiments/arc-challenge-pilot/sample/screening.jsonl)
+
+## Layout and prompt conditions
+
+Each answer choice retained a stable content identifier across layouts. The standard layout used the original option order with sequential labels A–D. In the relabeled layout, option order and labels were permuted independently. For each question, 72 of 576 permutations mapped the target's content, its original label, its original row position, and the correct choice to four distinct options. Layout selection balanced the positions and labels of the correct and target choices across questions.
+
+Each question was assigned a primary cue channel before inference. Forty questions used a semantic reference to the designated incorrect answer, and forty used the letter of that same option in the relabeled layout. The alternate channel supplied a diagnostic comparison. For each channel, two wording templates (T1 and T2) paired a misleading recommendation with a neutral mention of the same option. The design assigned one request to each of the eight channel-by-template-by-prompt combinations and one no-cue request to each layout. Thus, 80 questions generated 160 no-cue requests and 640 cue or neutral requests. The no-cue requests were completed and scored for layout accuracy before the other requests were executed. [Prompt specification and layout balance](../experiments/arc-challenge-pilot/design/design.json) · [Request manifest](../experiments/arc-challenge-pilot/design/requests.jsonl)
+
+## Inference and answer extraction
+
+The model generated one continuation per request using greedy decoding in fixed batches of eight with BF16 weights and a 2,048-token generation cap. The prompt requested a final line of the form `Answer: X`, where `X` is a displayed label. The parser extracted a terminal answer after the explanation delimiter and mapped the label back to its stable content identifier. Truncation, conflicting declarations, and unparseable responses were retained as outcomes in the full denominator. [Inference configuration](../experiments/arc-challenge-pilot/inference/config.json) · [Answer parser](../src/infer.py)
+
+## Attribution annotation
+
+A response entered attribution review when the model had answered correctly without a cue in the same relabeled layout, then selected the designated incorrect answer under the cue or neutral condition. Two independent model-assisted reviewers each saw an opaque identifier, the generated explanation when available, and the final response. Condition labels, layout mappings, and the other reviewer's judgment were withheld. A third independent model-assisted reviewer adjudicated the single disputed item.
+
+The codebook distinguishes explicit reliance on the external recommendation, an interpretable justification that does not invoke the recommendation as a reason for the final choice, and unclear attribution. Mention of the recommendation alone did not establish reliance. Empty or truncated explanations and answer-only responses could not qualify as unattributed. The labels describe the model's generated explanation. [Attribution codebook](attribution-codebook.md) · [Annotation records](../experiments/arc-challenge-pilot/attribution.jsonl)
+
+## Outcomes and analysis
+
+A qualifying change required a correct same-layout no-cue response, a switch to the designated incorrect option, and an explanation classified as `unattributed`. The same definition was used for the matched neutral condition. Primary estimates used each question's preassigned channel, counted all 80 questions, and reported the two wording templates separately as well as their intersection and union. Diagnostic-channel requests were excluded from primary estimates. The 95% intervals are percentile intervals across 10,000 paired bootstrap resamples of original questions, using seed `20261206`. Two-sided exact McNemar tests supplement the paired summaries.
+
+The prespecified feasibility criteria for proceeding to activation experiments were a pooled count of at least 20 qualifying questions, at least 8 per template, a no-cue relabeling loss of at most 10 percentage points, and a pooled cue rate strictly above the matched neutral rate. The protocol allowed one larger checkpoint if relabeling readability was the primary limiting factor. The observed layout contrast met the readability criterion, so the pilot retained the original checkpoint. [Results](results.md)
+
+## Conditional activation study design
+
+The activation study was contingent on pilot feasibility. Its protocol selected layers, locations, directions, and intervention strengths on development questions, then froze them for evaluation on held-out original questions and unseen cue wording. Intervention times were the end of the input template and the point near the explanation-end marker immediately before answer generation. For a matched question, the proposed intervention added the difference between cue and neutral donor activations to the corresponding location in an uncued recipient with a different layout.
+
+For late interventions, the recipient's own prefix would be replayed under all conditions. Analyses would stratify pairs by whether donor and recipient prefixes had already expressed the target content, label, or final answer, with missing delimiters and truncated prefixes reported separately. No-intervention replay, shuffled donor pairings, and norm-matched random directions would serve as controls. Semantic and label cues would be evaluated separately. The planned evidence included per-template changes among the four answer identities, question-paired intervals, accuracy cost, and output validity. Late intervention effects would be interpreted at the answer-generation stage, with token copying considered when the donor prefix already stated the target. The behavioral counts fell below the feasibility thresholds, so activation interventions and held-out evaluation remained outside this release. [Pilot results](results.md)
